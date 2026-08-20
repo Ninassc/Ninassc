@@ -3,13 +3,21 @@
 - 🌱 Estudando: Next.js, React, Prisma, PostgreSQL, C# (.Net, EntityFramework, CRUD)
 - 📫 Email: ninasepulvedacarvalho@gmail.com
 
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=Ninassc&show_icons=true&theme=tokyonight" />
-</a>
-<a href="https://github.com/anuraghazra/convoychat">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ninassc&hide=portugol,html,css&theme=synthwave" />
-</a>
+<div>
+  <a href="https://github-stats-extended.vercel.app/api/top-langs?username=Ninassc&langs_count=4&theme=transparent&hide=portugol,html,css,cmake,c%2B%2B">
+    <img
+      src="https://github-stats-extended.vercel.app/api/top-langs?username=Ninassc&langs_count=4&theme=transparent&hide=portugol,html,css,cmake,c%2B%2B"
+      height="180"
+    >
+  </a>
 
+  <a href="https://github-stats-extended.vercel.app/api?username=Ninassc&include_all_commits=true&theme=transparent">
+    <img
+      src="https://github-stats-extended.vercel.app/api?username=Ninassc&include_all_commits=true&theme=transparent"
+      height="180"
+    >
+  </a>
+</div>
 
 ## My Skill Set  
 <table><tr><td valign="top" width="33%">
