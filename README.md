@@ -99,19 +99,6 @@ const nina: Developer = {
 
 <img src="https://streak-stats.demolab.com?user=Ninassc&background=0D1117&ring=FF2E97&fire=FF9AD5&currStreakLabel=FF2E97&sideLabels=FF9AD5&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=FF2E97&border=FF2E97&border_radius=10" alt="streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ninassc&bg_color=0D1117&color=FF2E97&line=FF9AD5&point=FFFFFF&area=true&area_color=FF2E97&hide_border=true&title_color=FF2E97" width="100%" alt="activity graph"/>
-
-</div>
-
-<img src=".assets/divider.svg" width="100%" alt="divider"/>
-
-<!-- ═══════════════════════ TROPHIES ═══════════════════════ -->
-## `$ ./achievements --list`
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Ninassc&theme=radical&no-frame=true&no-bg=true&margin-w=12&row=1&column=6" alt="trophies"/>
-
 </div>
 
 <img src=".assets/divider.svg" width="100%" alt="divider"/>
