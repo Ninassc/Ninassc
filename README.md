@@ -1,7 +1,7 @@
 <!-- ═══════════════════════ HEADER ═══════════════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:0B2A2F,100:003B2E&height=230&section=header&text=NINA%20SEP%C3%9ALVEDA&fontSize=64&fontColor=00FF9C&fontAlignY=40&stroke=00E5FF&strokeWidth=2&desc=%3C%20Mobile%20%2F%3E%20%2B%20%3C%20Web%20%2F%3E%20Developer%20&descSize=22&descAlignY=64&descColor=00E5FF&animation=twinkling" width="100%" alt="header"/>
+<img src=".assets/header.svg" width="100%" alt="Nina Sepúlveda - Mobile & Web Developer"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=00FF9C&background=0D111700&center=true&vCenter=true&repeat=true&width=700&height=60&lines=%24+whoami;%3E+nina_sepulveda+%7C+developer;%3E+building+apps+with+Flutter+%26+Flask;%3E+compiling+knowledge...+%5B%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91%5D+90%25;%3E+status%3A+online+%F0%9F%9F%A2" alt="Typing SVG"/>
@@ -15,7 +15,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,2,5,30&height=3&section=header" width="100%" alt="divider"/>
+<img src=".assets/divider.svg" width="100%" alt="divider"/>
 
 <!-- ═══════════════════════ WHOAMI ═══════════════════════ -->
 ## `> whoami`
@@ -34,7 +34,7 @@ const nina: Developer = {
 };
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,2,5,30&height=3&section=header" width="100%" alt="divider"/>
+<img src=".assets/divider.svg" width="100%" alt="divider"/>
 
 <!-- ═══════════════════════ STACK ═══════════════════════ -->
 ## `$ ls ./stack`
@@ -72,7 +72,7 @@ const nina: Developer = {
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,2,5,30&height=3&section=header" width="100%" alt="divider"/>
+<img src=".assets/divider.svg" width="100%" alt="divider"/>
 
 <!-- ═══════════════════════ STATUS ═══════════════════════ -->
 ## `$ cat ./status.log`
@@ -87,7 +87,7 @@ const nina: Developer = {
 - [ -- ] Dormir cedo ........... falhou (exit code 1)
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,2,5,30&height=3&section=header" width="100%" alt="divider"/>
+<img src=".assets/divider.svg" width="100%" alt="divider"/>
 
 <!-- ═══════════════════════ STATS ═══════════════════════ -->
 ## `$ git log --stats`
@@ -99,22 +99,10 @@ const nina: Developer = {
 
 <img src="https://streak-stats.demolab.com?user=Ninassc&background=0D1117&ring=00FF9C&fire=00E5FF&currStreakLabel=00FF9C&sideLabels=00E5FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=00FF9C&border=00FF9C&border_radius=10" alt="streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ninassc&bg_color=0D1117&color=00FF9C&line=00E5FF&point=FFFFFF&area=true&area_color=00FF9C&hide_border=true&title_color=00FF9C" width="100%" alt="activity graph"/>
-
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,2,5,30&height=3&section=header" width="100%" alt="divider"/>
+<img src=".assets/divider.svg" width="100%" alt="divider"/>
 
-<!-- ═══════════════════════ TROPHIES ═══════════════════════ -->
-## `$ ./achievements --list`
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Ninassc&theme=matrix&no-frame=true&no-bg=true&margin-w=12&row=1&column=6" alt="trophies"/>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,2,5,30&height=3&section=header" width="100%" alt="divider"/>
 
 <!-- ═══════════════════════ PROJETOS ═══════════════════════ -->
 ## `$ cd ./projects`
@@ -126,16 +114,16 @@ const nina: Developer = {
 
 <div align="center">
 
-<a href="https://github.com/Ninassc/NOME_DO_REPO_1">
+<a href="[https://github.com/Ninassc/Argon](https://github.com/Ninassc/Argon)">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ninassc&repo=NOME_DO_REPO_1&bg_color=0D1117&title_color=00FF9C&text_color=C9D1D9&icon_color=00E5FF&border_color=00FF9C&border_radius=10" alt="Projeto 1"/>
 </a>
-<a href="https://github.com/Ninassc/NOME_DO_REPO_2">
+<a href="[https://github.com/Ninassc/NOME_DO_REPO_2](https://github.com/Ninassc/Pokedex)">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ninassc&repo=NOME_DO_REPO_2&bg_color=0D1117&title_color=00FF9C&text_color=C9D1D9&icon_color=00E5FF&border_color=00FF9C&border_radius=10" alt="Projeto 2"/>
 </a>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,2,5,30&height=3&section=header" width="100%" alt="divider"/>
+<img src=".assets/divider.svg" width="100%" alt="divider"/>
 
 <!-- ═══════════════════════ SNAKE ═══════════════════════ -->
 ## `$ ./snake --eat commits`
@@ -168,6 +156,6 @@ $ ping nina@dev
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=4000&pause=1500&color=00E5FF&center=true&vCenter=true&width=520&height=30&lines=%2F%2F+feito+com+%E2%98%95+e+muito+c%C3%B3digo;process.exit(0)+%F0%9F%92%9A" alt="footer typing"/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:003B2E,50:0B2A2F,100:0D1117&height=100&section=footer" width="100%" alt="footer"/>
+<img src=".assets/footer.svg" width="100%" alt="footer"/>
 
 </div>
