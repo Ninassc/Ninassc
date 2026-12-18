@@ -4,14 +4,14 @@
 <img src=".assets/header.svg" width="100%" alt="Nina Sepúlveda - Mobile & Web Developer"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=00FF9C&background=0D111700&center=true&vCenter=true&repeat=true&width=700&height=60&lines=%24+whoami;%3E+nina_sepulveda+%7C+developer;%3E+building+apps+with+Flutter+%26+Flask;%3E+compiling+knowledge...+%5B%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91%5D+90%25;%3E+status%3A+online+%F0%9F%9F%A2" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=FF2E97&background=0D111700&center=true&vCenter=true&repeat=true&width=700&height=60&lines=%24+whoami;%3E+nina_sepulveda+%7C+developer;%3E+building+apps+with+Flutter+%26+Flask;%3E+compiling+knowledge...+%5B%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91%5D+90%25;%3E+status%3A+online+%F0%9F%92%97" alt="Typing SVG"/>
 </a>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Ninassc&label=ACESSOS&color=00FF9C&labelColor=0D1117&style=for-the-badge" alt="views"/>
-<img src="https://img.shields.io/github/followers/Ninassc?label=FOLLOWERS&style=for-the-badge&labelColor=0D1117&color=00E5FF&logo=github&logoColor=00E5FF" alt="followers"/>
-<img src="https://img.shields.io/badge/STATUS-ONLINE-00FF9C?style=for-the-badge&labelColor=0D1117" alt="status"/>
+<img src="https://komarev.com/ghpvc/?username=Ninassc&label=ACESSOS&color=FF2E97&labelColor=0D1117&style=for-the-badge" alt="views"/>
+<img src="https://img.shields.io/github/followers/Ninassc?label=FOLLOWERS&style=for-the-badge&labelColor=0D1117&color=FF9AD5&logo=github&logoColor=FF9AD5" alt="followers"/>
+<img src="https://img.shields.io/badge/STATUS-ONLINE-FF2E97?style=for-the-badge&labelColor=0D1117" alt="status"/>
 
 </div>
 
@@ -43,14 +43,14 @@ const nina: Developer = {
 
 **📱 MOBILE**<br/>
 <img src="https://img.shields.io/badge/Flutter-0D1117?style=for-the-badge&logo=flutter&logoColor=02569B" alt="Flutter"/>
-<img src="https://img.shields.io/badge/Dart-0D1117?style=for-the-badge&logo=dart&logoColor=00C4B3" alt="Dart"/>
+<img src="https://img.shields.io/badge/Dart-0D1117?style=for-the-badge&logo=dart&logoColor=0175C2" alt="Dart"/>
 <img src="https://img.shields.io/badge/Kotlin-0D1117?style=for-the-badge&logo=kotlin&logoColor=7F52FF" alt="Kotlin"/>
 <img src="https://img.shields.io/badge/Jetpack%20Compose-0D1117?style=for-the-badge&logo=jetpackcompose&logoColor=4285F4" alt="Jetpack Compose"/>
 <img src="https://img.shields.io/badge/Swift-0D1117?style=for-the-badge&logo=swift&logoColor=F05138" alt="Swift"/>
 
 **⚙️ BACK-END**<br/>
 <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python"/>
-<img src="https://img.shields.io/badge/Flask-0D1117?style=for-the-badge&logo=flask&logoColor=00FF9C" alt="Flask"/>
+<img src="https://img.shields.io/badge/Flask-0D1117?style=for-the-badge&logo=flask&logoColor=FF2E97" alt="Flask"/>
 <img src="https://img.shields.io/badge/C%23-0D1117?style=for-the-badge&logo=csharp&logoColor=9B4F96" alt="C#"/>
 <img src="https://img.shields.io/badge/.NET-0D1117?style=for-the-badge&logo=dotnet&logoColor=7F52FF" alt=".NET"/>
 
@@ -62,7 +62,7 @@ const nina: Developer = {
 **🗄️ DATABASE**<br/>
 <img src="https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL"/>
 <img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL"/>
-<img src="https://img.shields.io/badge/Prisma-0D1117?style=for-the-badge&logo=prisma&logoColor=00E5FF" alt="Prisma"/>
+<img src="https://img.shields.io/badge/Prisma-0D1117?style=for-the-badge&logo=prisma&logoColor=FF9AD5" alt="Prisma"/>
 
 **🛠️ TOOLS**<br/>
 <img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05033" alt="Git"/>
@@ -77,14 +77,14 @@ const nina: Developer = {
 <!-- ═══════════════════════ STATUS ═══════════════════════ -->
 ## `$ cat ./status.log`
 
-```diff
-+ [ OK ] Flutter .............. em produção
-+ [ OK ] Flask + MySQL ........ em produção
-+ [ OK ] Android / iOS nativo .. praticando
-@@ [ .. ] Next.js + React ...... aprendendo @@
-@@ [ .. ] Prisma + PostgreSQL .. aprendendo @@
-@@ [ .. ] C# / .NET / EF ....... aprendendo @@
-- [ -- ] Dormir cedo ........... falhou (exit code 1)
+```text
+✔ [ OK ] Flutter ............... em produção
+✔ [ OK ] Flask + MySQL ......... em produção
+✔ [ OK ] Android / iOS nativo .. praticando
+⏳ [ .. ] Next.js + React ....... aprendendo
+⏳ [ .. ] Prisma + PostgreSQL ... aprendendo
+⏳ [ .. ] C# / .NET / EF ........ aprendendo
+✘ [ -- ] Dormir cedo ........... falhou (exit code 1)
 ```
 
 <img src=".assets/divider.svg" width="100%" alt="divider"/>
@@ -94,31 +94,40 @@ const nina: Developer = {
 
 <div align="center">
 
-<img height="180" src="https://github-stats-extended.vercel.app/api?username=Ninassc&include_all_commits=true&show_icons=true&hide_border=false&border_radius=10&bg_color=0D1117&title_color=00FF9C&text_color=C9D1D9&icon_color=00E5FF&ring_color=00FF9C&border_color=00FF9C" alt="stats"/>
-<img height="180" src="https://github-stats-extended.vercel.app/api/top-langs?username=Ninassc&langs_count=5&layout=compact&border_radius=10&bg_color=0D1117&title_color=00FF9C&text_color=C9D1D9&border_color=00FF9C&hide=portugol,html,css,cmake,c%2B%2B" alt="top langs"/>
+<img height="180" src="https://github-stats-extended.vercel.app/api?username=Ninassc&include_all_commits=true&show_icons=true&hide_border=false&border_radius=10&bg_color=0D1117&title_color=FF2E97&text_color=C9D1D9&icon_color=FF9AD5&ring_color=FF2E97&border_color=FF2E97" alt="stats"/>
+<img height="180" src="https://github-stats-extended.vercel.app/api/top-langs?username=Ninassc&langs_count=5&layout=compact&border_radius=10&bg_color=0D1117&title_color=FF2E97&text_color=C9D1D9&border_color=FF2E97&hide=portugol,html,css,cmake,c%2B%2B" alt="top langs"/>
 
-<img src="https://streak-stats.demolab.com?user=Ninassc&background=0D1117&ring=00FF9C&fire=00E5FF&currStreakLabel=00FF9C&sideLabels=00E5FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=00FF9C&border=00FF9C&border_radius=10" alt="streak"/>
+<img src="https://streak-stats.demolab.com?user=Ninassc&background=0D1117&ring=FF2E97&fire=FF9AD5&currStreakLabel=FF2E97&sideLabels=FF9AD5&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=FF2E97&border=FF2E97&border_radius=10" alt="streak"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ninassc&bg_color=0D1117&color=FF2E97&line=FF9AD5&point=FFFFFF&area=true&area_color=FF2E97&hide_border=true&title_color=FF2E97" width="100%" alt="activity graph"/>
 
 </div>
 
 <img src=".assets/divider.svg" width="100%" alt="divider"/>
 
+<!-- ═══════════════════════ TROPHIES ═══════════════════════ -->
+## `$ ./achievements --list`
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Ninassc&theme=radical&no-frame=true&no-bg=true&margin-w=12&row=1&column=6" alt="trophies"/>
+
+</div>
+
+<img src=".assets/divider.svg" width="100%" alt="divider"/>
 
 <!-- ═══════════════════════ PROJETOS ═══════════════════════ -->
 ## `$ cd ./projects`
 
-<!--
-  Troque NOME_DO_REPO_1 e NOME_DO_REPO_2 pelos nomes exatos dos seus repositórios.
-  Para mais cards, copie um bloco <a>...</a>.
--->
+<!-- Para adicionar mais projetos, copie um bloco <a>...</a> e troque o nome do repositório. -->
 
 <div align="center">
 
-<a href="[https://github.com/Ninassc/Argon](https://github.com/Ninassc/Argon)">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ninassc&repo=NOME_DO_REPO_1&bg_color=0D1117&title_color=00FF9C&text_color=C9D1D9&icon_color=00E5FF&border_color=00FF9C&border_radius=10" alt="Projeto 1"/>
+<a href="https://github.com/Ninassc/Argon">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ninassc&repo=Argon&bg_color=0D1117&title_color=FF2E97&text_color=C9D1D9&icon_color=FF9AD5&border_color=FF2E97&border_radius=10" alt="Projeto 1"/>
 </a>
-<a href="[https://github.com/Ninassc/NOME_DO_REPO_2](https://github.com/Ninassc/Pokedex)">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ninassc&repo=NOME_DO_REPO_2&bg_color=0D1117&title_color=00FF9C&text_color=C9D1D9&icon_color=00E5FF&border_color=00FF9C&border_radius=10" alt="Projeto 2"/>
+<a href="https://github.com/Ninassc/Pokedex">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ninassc&repo=Pokedex&bg_color=0D1117&title_color=FF2E97&text_color=C9D1D9&icon_color=FF9AD5&border_color=FF2E97&border_radius=10" alt="Projeto 2"/>
 </a>
 
 </div>
@@ -154,7 +163,7 @@ $ ping nina@dev
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=4000&pause=1500&color=00E5FF&center=true&vCenter=true&width=520&height=30&lines=%2F%2F+feito+com+%E2%98%95+e+muito+c%C3%B3digo;process.exit(0)+%F0%9F%92%9A" alt="footer typing"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=4000&pause=1500&color=FF9AD5&center=true&vCenter=true&width=520&height=30&lines=%2F%2F+feito+com+%E2%98%95+e+muito+c%C3%B3digo;process.exit(0)+%F0%9F%92%9A" alt="footer typing"/>
 
 <img src=".assets/footer.svg" width="100%" alt="footer"/>
 
